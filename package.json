@@ -98,7 +98,7 @@
     "crypto-js": "4.0.0",
     "css-loader": "^5.2.6",
     "css-minimizer-webpack-plugin": "^4.2.2",
-    "diff": "5.1.0",
+    "diff": "9.0.0",
     "dompurify": "^3.0.0",
     "downsample": "1.4.0",
     "echarts": "5.4.0",
